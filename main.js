@@ -4,7 +4,7 @@ const historyList = document.getElementById('history-list');
 const themeToggle = document.getElementById('theme-toggle');
 const body = document.body;
 
-const dinnerMenus = ["Pizza", "Hamburger", "Sushi", "Pasta", "Chicken", "Salad", "Steak", "Taco", "Ramen", "Curry"];
+const dinnerMenus = ["피자", "햄버거", "초밥", "파스타", "치킨", "샐러드", "스테이크", "타코", "라멘", "카레"];
 
 // Load saved theme preference
 const currentTheme = localStorage.getItem('theme');
